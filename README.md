@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m Arjun, an aspiring data analyst with a strong interest in turning raw data into meaningful insights. I have hands-on experience with SQL, <br>Python/R, Excel, and data visualization tools like Power BI and Tableau. I enjoy working on real-world datasets, building analytical models, <br>and creating dashboards that support data-driven decisions. I’m continuously learning and exploring how data science and AI can be <br>applied to solve practical problems and create impact.
+I’m Arjun, a data analyst with a strong interest in turning raw data into meaningful insights. I have hands-on experience with SQL, <br>Python/R, Excel, and data visualization tools like Power BI and Tableau. I enjoy working on real-world datasets, building analytical models, <br>and creating dashboards that support data-driven decisions. I’m continuously learning and exploring how data science and AI can be <br>applied to solve practical problems and create impact.
 
 
 ## 🌐 Socials:
